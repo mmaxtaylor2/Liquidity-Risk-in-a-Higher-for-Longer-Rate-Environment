@@ -6,6 +6,10 @@ Liquidity Risk in a Higher-for-Longer Rate Environment Spreadsheet: https://docs
 
 ---
 
+## At a Glance
+
+![KPI Dashboard](assets/kpi-dashboard.png)
+
 ## Business Question
 
 How does a structurally higher interest-rate environment quietly erode corporate liquidity and strategic flexibility — even when near-term solvency risk appears low — and how should treasury teams adapt their decision frameworks before stress becomes operationally visible?
@@ -81,7 +85,6 @@ These effects accumulate gradually and are often missed by static liquidity repo
 ## Appendix: Model Screenshots (Executive Review Views)
 
 **KPI Dashboard**  
-![KPI Dashboard](assets/kpi-dashboard.png)
 
 **Liquidity Runway**  
 ![Liquidity Runway](https://github.com/mmaxtaylor2/Liquidity-Risk-in-a-Higher-for-Longer-Rate-Environment/blob/main/assets/liqudity-runway.png?raw=true))
