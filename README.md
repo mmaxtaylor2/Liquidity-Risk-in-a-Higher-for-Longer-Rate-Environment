@@ -8,7 +8,10 @@ Liquidity Risk in a Higher-for-Longer Rate Environment Spreadsheet: https://docs
 
 ## At a Glance
 
-![KPI Dashboard](assets/kpi-dashboard.png)
+![Liquidity paths under rate shocks](assets/liquidity_paths.svg)
+
+- With $8.4bn of floating-rate debt, a +300 bps shock plus weaker demand cuts quarterly free cash flow from $0.79bn to $0.13bn
+- Liquidity still grows to about **$18.5bn** after 8 quarters, far above the $2bn minimum: the risk is a slower build, not a shortfall
 
 ## Business Question
 
@@ -91,3 +94,5 @@ These effects accumulate gradually and are often missed by static liquidity repo
 
 **Key Assumptions**  
 ![Key Assumptions](assets/key-assumptions.png)
+
+![KPI Dashboard](assets/kpi-dashboard.png)
