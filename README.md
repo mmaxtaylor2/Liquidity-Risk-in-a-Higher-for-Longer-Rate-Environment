@@ -1,8 +1,6 @@
 # Liquidity Risk in a Higher-for-Longer Rate Environment
 
-**Skills:** Google Sheets · treasury analysis · interest rate exposure · liquidity forecasting · scenario analysis
-
-**Keywords:** Liquidity risk · Interest rate exposure · Cash flow forecasting · Stress testing · Treasury analysis
+**Skills:** Google Sheets · treasury analysis · interest rate exposure · liquidity forecasting · scenario analysis · liquidity risk · cash flow forecasting · stress testing
 
 I stress tested United Airlines' liquidity under rates that stay high for two years. The point wasn't whether United runs out of cash (it doesn't). It was how much cash it never gets to build.
 
