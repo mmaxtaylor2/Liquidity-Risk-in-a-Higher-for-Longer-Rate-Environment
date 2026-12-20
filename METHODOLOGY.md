@@ -78,9 +78,9 @@ These effects accumulate gradually and are often missed by static liquidity repo
 **KPI Dashboard**  
 
 **Liquidity Runway**  
-![Liquidity Runway](https://github.com/mmaxtaylor2/Liquidity-Risk-in-a-Higher-for-Longer-Rate-Environment/blob/main/assets/liqudity-runway.png?raw=true)
+![Liquidity paths](assets/liquidity_paths.png)
 
 **Key Assumptions**  
-![Key Assumptions](assets/key-assumptions.png)
+![Quarterly net cash flow](assets/quarterly_cash.png)
 
-![KPI Dashboard](assets/kpi-dashboard.png)
+

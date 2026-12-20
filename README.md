@@ -6,15 +6,17 @@ I stress tested United Airlines' liquidity under rates that stay high for two ye
 
 **Model (Google Sheets, view only):** [open the model](https://docs.google.com/spreadsheets/d/1MG_1umnTM71S6mpqHAaJkIYeLX4keCICNl4IfOVoda4/edit?usp=sharing)
 
-![Liquidity paths under rate shocks](assets/liquidity_paths.svg)
+![Liquidity paths under rate shocks](assets/liquidity_paths.png)
 
 **What I found**
-- **$8.4B of United's debt is floating rate.** A +300 bps shock plus softer demand cuts quarterly net cash flow from $0.79B to $0.13B
-- **Liquidity still grows to about $18.5B** after 8 quarters, far above the $2B minimum
+- **$8.4B of United's debt is floating rate.** A +300 bps shock plus softer demand cuts quarterly net cash flow from $0.90B to $0.24B
+- **Liquidity still grows to about $19.4B** after 8 quarters, far above the $2B minimum
 - **What it costs is about $5.3B less cash after two years** compared with the base case. That's money that could have gone to fleet spending or paying down debt
 - A standard liquidity report would show this as fine, because the risk is a slower build, not a shortfall
 
-**How it works:** I took the floating-rate share of United's debt, repriced it under each rate scenario, ran quarterly cash flow after the higher interest bill and weaker demand, and projected liquidity over 8 quarters.
+![Quarterly net cash flow by scenario](assets/quarterly_cash.png)
+
+**How it works:** I took the floating-rate share of United's debt, repriced it under each rate scenario, subtracted only the extra interest from the shock (operating cash flow is already after today's interest), added the weaker-demand adjustment, and projected liquidity over 8 quarters.
 
 **Notes:** the treasury memo is in `memo/` and the full framework is in [METHODOLOGY.md](METHODOLOGY.md).
 
